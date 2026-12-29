@@ -1,0 +1,8 @@
+view.c
+people.c
+text.c
+panel.c
+../../lib/gitinit2gameshit/src/layer2/sp_l2_256_clip_set.c
+../../lib/gitinit2gameshit/src/layer2/sp_l2_256_clear.c
+../../lib/gitinit2gameshit/src/dma/sp_dma_fill.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_clip_set.c
