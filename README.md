@@ -6,6 +6,16 @@ Operation Wolf of 1988 for the ZX Spectrum, by Andrew Deakin, Ivan Horn and Jona
 
 One man goes in to free the hostages. Shoot soldiers, cars, boats and helicopters before they shoot you, and leave the hostages and nurses alone.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Operation Wolf Enhancer](https://spun.nextbestnetwork.com/catalogue/zyzer1). On a Next with SPUN:
+
+```
+.spun get zyzer1
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/zyzer1/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/operation_wolf](https://www.stalepixels.com/dev/spooge/operation_wolf/).
+
 ## What you need
 
 - A ZX Spectrum Next, with 1 MB or 2 MB.
